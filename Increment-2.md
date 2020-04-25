@@ -56,11 +56,11 @@ _Dileep Reddy Peddakam (ID – 19), Plotting and creating GUI in Tkinter_
 
 Importing the Libraries,
 
- 
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/1.png) 
 
 Loading the data and resizing it,
 
- 
+ ![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/2.png)
 
  
 
@@ -68,17 +68,19 @@ Preprocessing the data,
 
 -	Splitting and scaling the data
 -	One hot encoding
+
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/3.png)
  
 Building the CNN Model and Compiling it,
 
 For Increment 1:
 
  
-
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/4.png)
 
 Training the model with 10 epochs,
 
- 
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/5.png) 
 
 
 For Increment 2:
@@ -148,19 +150,15 @@ Plotting the Loss and Accuracy using the History Object,
 
 Displaying a Test Image,
 
- 
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/6.png) 
 
 
 Predicting the model with Test data file and displaying the accuracy of the model,
 
- 
+ ![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics2/10.png)
 
 The Accuracy with the test data is 97.4%
 
-
-Saving the Model
-
- 
 
 Creating GUI (Desktop Application)
 
@@ -168,8 +166,6 @@ Creating GUI (Desktop Application)
 -	Loading the ‘model.h5’ binary file to the Python script to classify
 
  
-![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics2/10.png)
-
  ![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics2/11.png)
 
 
