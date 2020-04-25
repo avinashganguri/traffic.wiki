@@ -62,25 +62,26 @@ Loading the data and resizing it,
 
  ![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/2.png)
 
- 
+  ![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/3.png)
+
 
 Preprocessing the data,
 
 -	Splitting and scaling the data
 -	One hot encoding
 
-![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/3.png)
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/4.png)
  
 Building the CNN Model and Compiling it,
 
 For Increment 1:
 
  
-![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/4.png)
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/5.png)
 
 Training the model with 10 epochs,
 
-![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/5.png) 
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/6.png) 
 
 
 For Increment 2:
@@ -150,7 +151,7 @@ Plotting the Loss and Accuracy using the History Object,
 
 Displaying a Test Image,
 
-![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/6.png) 
+![](https://github.com/avinashganguri/Traffic-Signs-Recognition/blob/master/pics/7.png) 
 
 
 Predicting the model with Test data file and displaying the accuracy of the model,
